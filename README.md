@@ -6,6 +6,14 @@ Java engineer exploring Python agents through backend debugging experiments.
 
 ☕ Java 17　·　🐍 Python　·　🔎 日志分析与检索增强生成
 
+## 最近更新的公开项目
+
+<!-- projects:start -->
+
+目前暂无可展示的公开项目。
+
+<!-- projects:end -->
+
 ## 一个订单号，三个实验
 
 订单号 A12 让服务报错，0012 却成功变成了 12。哪一种更难发现？
