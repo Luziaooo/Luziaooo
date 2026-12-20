@@ -10,7 +10,9 @@ Java engineer exploring Python agents through backend debugging experiments.
 
 <!-- projects:start -->
 
-目前暂无可展示的公开项目。
+| 项目 | 简介 | 主要语言 | 最近推送（UTC） |
+| --- | --- | --- | --- |
+| [sql2excel](https://github.com/Luziaooo/sql2excel) | 数据库查询导出excel | Python | 2026-12-20 |
 
 <!-- projects:end -->
 
